@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+   box-sizing: border-box;
+}
+body{
+    border: 2px black solid;
+    padding: 2px;
+    margin: 1rem;
+    display: grid;
+    background-position:20%;
+}
+
+#name{
+    color: rgb(0, 0, 0);
+    font-size: xx-large;
+    position: absolute;
+    top:3rem;
+    left: 50%;
+    align-items: center;
+}
+#name:hover{
+    background-color: aqua;
+}
+
+#Creative-web-developer{
+    color: rgb(0, 0, 0);
+    font-size: large;
+    font-family: cursive;
+    position: absolute;
+    top:5.3rem;
+    left: 50%;
+    align-items: center;
+}
+h3{
+    position:absolute;
+    top: 10rem;  
+    left:5rem; 
+}
+#content{
+    
+    position:absolute;
+    top: 12rem;  
+    left:5rem; 
+
+}
+
+h3:hover{
+    background-color: blue;
+}
+#skills{
+    position:absolute;
+    top: 20rem;  
+    left:5rem; 
+
+}
+#list{
+    position:absolute;
+    top: 22rem;  
+    left:5rem; 
+
+}
+#project{
+  
+    position:absolute;
+    top: 35rem;  
+    left:5rem;  
+}
+#projects{
+   position:absolute;
+    top: 37rem;  
+    left:5rem;  
+}
+#contact{
+
+ position:absolute;
+    top: 52rem;  
+    left:5rem;  
+}
+#footer{
+    color: chocolate;
+    margin-left:45%;
+    margin-right: 30%;
+    font-size: x-large;
+    font-family: cursive;
+}
+#footer:hover{
+    background-color: rgb(208, 208, 17);
+}
+
